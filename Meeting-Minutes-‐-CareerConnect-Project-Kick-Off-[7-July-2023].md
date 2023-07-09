@@ -1,0 +1,1 @@
+This document is for Project Kickoff Meeting minutes
