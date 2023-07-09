@@ -1,6 +1,6 @@
 <p align="center">
   <h1 align="center">
-    Meeting Minutes ‐ Discussion on Core Features (Epic) and User stories [8 July 2023]
+    Meeting Minutes ‐ Discussion on Core Features (Epic) and User stories
   </h1>
 </p>
 
