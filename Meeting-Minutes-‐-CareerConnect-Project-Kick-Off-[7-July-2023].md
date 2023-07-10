@@ -2,26 +2,26 @@ This document is for Project Kickoff Meeting minutes
 
 Team Innovators
 
-Project Kickoff
-Date: 7 July 2023							
-Time: 6:30 pm - 8:30 pm
-Location: Concordia Webster Library (In-Person)
+Project Kickoff;
+Date: 7 July 2023;							
+Time: 6:30 pm - 8:30 pm;
+Location: Concordia Webster Library (In-Person);
 
 Attendees:
 
-Gagandeep Kaur: Product Owner
-Karansinh Matroja: Business Analyst
-Merlin Mary Abraham: Architect
-Navdeep Kaur: QA
-Navjot Kamboj: Scrum Master
-Nishant Arora: Project Manager
+Gagandeep Kaur: Product Owner;
+Karansinh Matroja: Business Analyst;
+Merlin Mary Abraham: Architect;
+Navdeep Kaur: QA;
+Navjot Kamboj: Scrum Master;
+Nishant Arora: Project Manager;
 
 Agenda:
 
-Requirement Analysis with Jimi (Stakeholder)
-Discussion on the technology stack
-Role assignment
-Action items
+Requirement Analysis with Jimi (Stakeholder);
+Discussion on the technology stack;
+Role assignment;
+Action items;
 
 Meeting Summary:
 
@@ -42,31 +42,32 @@ The team decided to have Sprint planning, standups and retrospective meetings fo
 Decisions Made:
 
 Technology Stack
-Frontend: React
-Database: MySql
-Backend: java servlets (API)
-Deployment: Apache Tomcat
-CI/CD: Jenkins, Gradle
+Frontend: React;
+Database: MySql;
+Backend: java servlets (API);
+Deployment: Apache Tomcat;
+CI/CD: Jenkins, Gradle;
 
 Role Assignment
-README.md - Project Description: Assigned to Navjot (Issue: Navdeep)
-README.md - Team Members Information Table: Assigned to Navdeep (Issue: Nishant)
-README.md - Project Approach: Assigned to Merlin (Issue: Gagandeep)
-README.md - Technology Stack: Assigned to Nishant (Issue: Karan)
-README.md - Core Features: Assigned to Gagan (Issue: Nishant)
-User Stories and Task Creation: Assigned to the respective team members
+README.md - Project Description: Assigned to Navjot (Issue: Navdeep);
+README.md - Team Members Information Table: Assigned to Navdeep (Issue: Nishant);
+README.md - Project Approach: Assigned to Merlin (Issue: Gagandeep);
+README.md - Technology Stack: Assigned to Nishant (Issue: Karan);
+README.md - Core Features: Assigned to Gagan (Issue: Nishant);
+User Stories and Task Creation: Assigned to the respective team members;
 
 Action Items:
-Navjot: Complete the project description section of the README.md (Issue: Navdeep)
-Navdeep: Update team members' names, GitHub IDs, and roles/responsibilities in the README.md table (Issue: Nishant)
-Merlin: Define the project approach in the README.md (Issue: Gagandeep)
-Nishant: Document the finalized technology stack in the README.md (Issue: Karan)
-Team Members: To analyze the requirements for Sprint-1 and need to come up with core features and user stories.
+Navjot: Complete the project description section of the README.md (Issue: Navdeep);
+Navdeep: Update team members' names, GitHub IDs, and roles/responsibilities in the README.md table (Issue: Nishant);
+Merlin: Define the project approach in the README.md (Issue: Gagandeep);
+Nishant: Document the finalized technology stack in the README.md (Issue: Karan);
+Team Members: To analyze the requirements for Sprint-1 and need to come up with core features and user stories.;
 
 Next Meeting:
 
-Date: 8 July 2023
-Time: 7:30 - 8:30
+Date: 8 July 2023;
+Time: 7:30 - 8:30;
+
 Agenda: 
-Discuss Progress
-Discussing and Deciding Epics and User Stories
+Discuss Progress;
+Discussing and Deciding Epics and User Stories;
