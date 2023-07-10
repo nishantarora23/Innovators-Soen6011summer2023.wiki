@@ -12,12 +12,12 @@
 
 
 ### **Attendees:**
-* Gagandeep Kaur: Product Owner
-* Karansinh Matroja: Business Analyst
-* Merlin Mary Abraham: Architect
-* Navdeep Kaur: QA
-* Navjot Kamboj: Scrum Master
-* Nishant Arora: Project Manager
+* Gagandeep Kaur
+* Karansinh Matroja
+* Merlin Mary Abraham
+* Navdeep Kaur
+* Navjot Kamboj
+* Nishant Arora
 
 ### **Agenda:**
 1. Decisions on core features
