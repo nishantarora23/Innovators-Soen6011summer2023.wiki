@@ -20,24 +20,24 @@
 * Nishant Arora
 
 ### **Agenda:**
-Requirement Analysis with Jimi (Stakeholder)
-Discussion on the technology stack
-Role assignment
-Action items
+1. Requirement Analysis with Jimi (Stakeholder)
+2. Discussion on the technology stack
+3. Role assignment
+4. Action items
 
 ### **Meeting Summary:**
 The meeting of the Innovators group was held on 7 July 2023 at the Concordia Webster Library. The meeting lasted for 2 hours and focused on project kick-off, discussing the technology stack, and assigning roles for the upcoming Sprint-1 tasks.
 
 ### **Key Points Discussed:**
-The team conducted a project kick-off session, introducing the CareerConnect project to all members and providing an overview of the objectives and expectations.
-The technology stack to build the CareerConnect web application was discussed, and the overall architectural framework was decided.
-After evaluating the technology stack, the team optimized the framework, considering factors such as compatibility, performance, and availability of resources.
-Roles and responsibilities were discussed, and specific tasks were assigned to team members for Sprint-1.
-The identified tasks for Sprint-1 were discussed, including creating the README.md file, describing the project, updating the team members' information in a table, defining the project approach, and documenting the technology stack.
-Additionally, the creation of user stories, task creation, and the establishment of an Epic and feature structure were discussed.
-The team agreed to create a Wiki page to centralize project documentation and knowledge sharing.
-The team had a Q / A session with Jimi Mehta regarding how to initiate the project and discussed requirements for sprint-1.
-The team decided to have Sprint planning, standups and retrospective meetings for every sprint throughout the course of project development.
+1. The team conducted a project kick-off session, introducing the CareerConnect project to all members and providing an overview of the objectives and expectations.
+2. The technology stack to build the CareerConnect web application was discussed, and the overall architectural framework was decided.
+3. After evaluating the technology stack, the team optimized the framework, considering factors such as compatibility, performance, and availability of resources.
+4. Roles and responsibilities were discussed, and specific tasks were assigned to team members for Sprint-1.
+5. The identified tasks for Sprint-1 were discussed, including creating the README.md file, describing the project, updating the team members' information in a table, defining the project approach, and documenting the technology stack.
+6. Additionally, the creation of user stories, task creation, and the establishment of an Epic and feature structure were discussed.
+7. The team agreed to create a Wiki page to centralize project documentation and knowledge sharing.
+8. The team had a Q / A session with Jimi Mehta regarding how to initiate the project and discussed requirements for sprint-1.
+9. The team decided to have Sprint planning, standups and retrospective meetings for every sprint throughout the course of project development.
 
 ### **Decisions Made:**
 Following 4 epics and user -stories were identified : 
@@ -97,5 +97,5 @@ Following 4 epics and user -stories were identified :
 * Date: 8 July 2023
 * Time: 7:30 - 8:30
 #### **Agenda:** 
-Discuss Progress;
-Discussing and Deciding Epics and User Stories;
+1. Discuss Progress
+2. Discussing and Deciding Epics and User Stories
