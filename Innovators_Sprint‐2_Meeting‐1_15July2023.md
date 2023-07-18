@@ -119,7 +119,7 @@ Following features will be part of Sprint-2 :
 </table>
 
 ### **Next Meeting:**
-* Date: 16 July 2023
-* Time: 7:30 - 8:30
+* Date: 18 July 2023
+* Time: 17:00 - 18:00
 #### **Agenda:** 
 1. Discuss Progress
