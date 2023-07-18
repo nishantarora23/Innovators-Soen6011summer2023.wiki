@@ -1,6 +1,6 @@
 <p align="center">
   <h1 align="center">
-    Sprint-2 Status call
+    Sprint-2 Daily Meeting
   </h1>
 </p>
 
