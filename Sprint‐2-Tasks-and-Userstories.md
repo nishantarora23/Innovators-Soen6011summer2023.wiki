@@ -48,7 +48,8 @@
     <td>
         <ul>
             <li> <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/21">Upload or delete a resume(3)</a> </li>
-            <li> <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/18">Build a resume for candidate(3)</a>                         
+            <li> <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/18">Build a resume for candidate(3)</a> 
+            <li> <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/33">Browse Job offers from the student dashboard(3)</a>                        
             </li>
         </ul>
    </td>
