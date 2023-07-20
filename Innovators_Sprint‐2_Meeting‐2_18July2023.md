@@ -87,7 +87,7 @@ Following features will be part of Sprint-2 :
         <ul>
           <li>Build a resume for candidate using form-based inputs</li>
           <li>Update a resume</li>
-          <li>Upload resume for a job offer</li>
+          <li>Browse Job offers from the student dashboard</li>
         </ul>
       </td>
       <td>
