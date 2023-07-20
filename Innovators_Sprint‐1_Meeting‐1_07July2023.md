@@ -5,7 +5,7 @@
 </p>
 
 **Date:** 7 July 2023<br>
-**Time:** 6:30 pm - 8:30 pm>
+**Time:** 6:30 pm - 8:30 pm<br>
 **Location:** Concordia Webster Library (In-Person);<br>
 
 
