@@ -45,4 +45,4 @@ Individual progress of each team member on their respective tasks.
 * Date: 31 July 2023
 * Time: 9:00 - 10:00
 #### **Agenda:** 
-1. Discuss Progress
+1. Sprint-3 closure
