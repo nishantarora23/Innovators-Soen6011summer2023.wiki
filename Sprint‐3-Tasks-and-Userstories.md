@@ -3,7 +3,7 @@
     <h4>Task 1 : <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/65">Jenkins set up for Continuous Integration</a></h4>
     <h4>Task 2 : <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/66">Gradle configuration for Dependency Management</a></h4>
     <h4>Task 3 : <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/67">Junit platform configuration and testing</a></h4>
-    <h4>Task 3 : <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/68">Acceptance testing Plan for CareerConnect</a></h4>
+    <h4>Task 4 : <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/68">Acceptance testing Plan for CareerConnect</a></h4>
 
 <h3> Sprint Board :<h3>
 <table>
