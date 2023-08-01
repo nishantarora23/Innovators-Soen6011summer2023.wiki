@@ -1,4 +1,4 @@
-<h2> Sprint-2 </h2>
+<h2> Sprint-3 </h2>
 <h3> Initial Setup : <h3>
     <h4>Task 1 : <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/65">Jenkins set up for Continuous Integration</a></h4>
     <h4>Task 2 : <a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/66">Gradle configuration for Dependency Management</a></h4>
