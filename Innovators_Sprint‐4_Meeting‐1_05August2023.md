@@ -38,6 +38,7 @@ Individual progress of each team member on their respective tasks.
 * Nishant and Merlin to work on issues related to integration testing.
 * Navjot to plan User Acceptance Test.
 * Gagandeep and Karan to work on finding bugs and creating issues.
+
 ### **Next Meeting:**
 * Date: 07 August 2023
 * Time: 9:30 - 10:00
