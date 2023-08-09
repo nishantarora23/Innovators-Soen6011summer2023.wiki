@@ -1,6 +1,12 @@
-Date: 05 August 2023
-Time: 8:30 pm - 9:00 pm
-Location: Online Zoom Meeting
+<p align="center">
+  <h1 align="center">
+    Sprint-4 Daily Meeting
+  </h1>
+</p>
+
+**Date:** 05 August 2023<br>
+**Time:** 8:30 pm - 9:00 pm<br>
+**Location:** Online Zoom Meeting<br>
 
 ### **Attendees:**
 * Gagandeep Kaur
