@@ -17,7 +17,7 @@
 * Nishant Arora
 
 ### **Agenda:**
-- Discussion regarding the progress after Sprint-3.
+- Discussion regarding the progress of sprint 4.
 - discuss progress of User Acceptance tests.
 - Reporting bugs on individual level.
 
