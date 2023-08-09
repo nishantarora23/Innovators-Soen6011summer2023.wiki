@@ -2,7 +2,7 @@ Date: 05 August 2023
 Time: 8:30 pm - 9:00 pm
 Location: Online Zoom Meeting
 
-**## Attendees:**
+## **Attendees:**
 * Gagandeep Kaur
 * Karansinh Matroja
 * Merlin Mary Abraham
