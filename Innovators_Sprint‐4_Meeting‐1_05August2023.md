@@ -2,21 +2,21 @@ Date: 05 August 2023
 Time: 8:30 pm - 9:00 pm
 Location: Online Zoom Meeting
 
-## Attendees:
+**## Attendees:**
 * Gagandeep Kaur
 * Karansinh Matroja
 * Merlin Mary Abraham
 * Navdeep Kaur
 * Navjot Kamboj
 * Nishant Arora
-## Agenda:
+**## Agenda:**
 - Discussion regarding the progress after Sprint-3,
 - Plan for User Acceptance tests.
 - Reporting bugs on individual level.
-## Meeting Summary:
+**## Meeting Summary:**
 The meeting of the Innovators group was held on 05 August 2023 on Zoom. The meeting lasted for  half an hour. The team discussed the overall progress of the Sprint-4 tasks.
 
-## Key Points Discussed:
+**## Key Points Discussed:**
 Individual progress of each team member on their respective tasks.
 
 * Nishant gave the overview about the over all progress of the system.
@@ -25,15 +25,15 @@ Individual progress of each team member on their respective tasks.
 * Merlin has completed the issues related to student dashboard and created new issues related to bugs found.
 
 
-## Decisions Made:
+**## Decisions Made:**
 * Navdeep to create unit test.
 * Nishant to work on integration testing.
 * Navjot to plan User Acceptance Test.
 * Navjot will be writing left Acceptance Tests and everyone to create test cases in github.
 
-## Next Meeting:
+**## Next Meeting:**
 * Date: 07 August 2023
 * Time: 9:30 - 10:00
 
-## Agenda:
+**## Agenda:**
 1. Sprint-4 progress discussion
