@@ -35,10 +35,9 @@ Individual progress of each team member on their respective tasks.
 
 ### **Decisions Made:**
 * Navdeep to create unit test.
-* Nishant to work on integration testing.
+* Nishant and Merlin to work on issues related to integration testing.
 * Navjot to plan User Acceptance Test.
-* Navjot will be writing left Acceptance Tests and everyone to create test cases in github.
-
+* Gagandeep and Karan to work on finding bugs and creating issues.
 ### **Next Meeting:**
 * Date: 07 August 2023
 * Time: 9:30 - 10:00
