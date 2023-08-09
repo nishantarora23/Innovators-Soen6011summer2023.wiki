@@ -24,6 +24,14 @@
   </tr>
   <tr>
     <td>3.</td>
+    <td>The application not displayed on student dashboard after Rejection</td>
+    <td><a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/148">#148</a></td>
+    <td>
+        
+   </td>
+  </tr>
+  <tr>
+    <td>4.</td>
     <td>Image Missing in Alumni Success Story Section of Student Dashboard</td>
     <td><a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/150">#150</a></td>
     <td>
@@ -31,7 +39,7 @@
    </td>
   </tr>
   <tr>
-    <td>4.</td>
+    <td>5.</td>
     <td>Disappearance of 'Name' Field Data in Job Posting After Update from Admin Dashboard</td>
     <td><a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/154">#154</a></td>
     <td>
@@ -39,7 +47,7 @@
    </td>
   </tr>
   <tr>
-    <td>5.</td>
+    <td>6.</td>
     <td>Error in pop up for Job Posting After Update from Admin Dashboard</td>
     <td><a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/155">#155</a></td>
     <td>
