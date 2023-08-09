@@ -54,4 +54,12 @@
         
    </td>
   </tr>
+ <tr>
+    <td>7.</td>
+    <td>Add missing comments in the code base</td>
+    <td><a href="https://github.com/nishantarora23/Innovators-Soen6011summer2023/issues/156">#156</a></td>
+    <td>
+        
+   </td>
+  </tr>
 </table>
