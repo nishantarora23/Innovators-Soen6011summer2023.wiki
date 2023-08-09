@@ -9,10 +9,12 @@ Location: Online Zoom Meeting
 * Navdeep Kaur
 * Navjot Kamboj
 * Nishant Arora
+
 ### **Agenda:**
 - Discussion regarding the progress after Sprint-3,
 - Plan for User Acceptance tests.
 - Reporting bugs on individual level.
+
 ### **Meeting Summary:**
 The meeting of the Innovators group was held on 05 August 2023 on Zoom. The meeting lasted for  half an hour. The team discussed the overall progress of the Sprint-4 tasks.
 
