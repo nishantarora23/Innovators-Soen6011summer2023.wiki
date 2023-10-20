@@ -10,9 +10,7 @@
     <td>1.</td>
     <td>Release Qualification v1.0 Activities</td>
     <td><a href="https://healthoway.atlassian.net/browse/JH-1">JH-1</a></td>
-    <td>This core feature aims to implement a comprehensive authentication and registration system for CareerConnect web application, allowing employers, students, and admins to securely access and manage their accounts.<br><br><b>As a</b> user (Employer/Student/Admin)<br>
-<b>I want to</b> be register and authenticate,<br>
-<b>So that I can</b> have a secured access to the website</td>
+    <td>This feature aims to handle various tasks needed for the successful completion of the ICE-JobHive v1.0 Release.</td>
 	<td>Highest</td>
   </tr>
   <tr>
